@@ -1,0 +1,18 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <text x="100" y="250" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="#ffffff">
+    Shivam Maurya
+  </text>
+  <text x="100" y="320" font-family="Arial, sans-serif" font-size="36" fill="#10b981">
+    Full-stack Engineer
+  </text>
+  <text x="100" y="400" font-family="Arial, sans-serif" font-size="24" fill="#a3a3a3">
+    Building high-converting web experiences
+  </text>
+  <text x="100" y="450" font-family="Arial, sans-serif" font-size="24" fill="#a3a3a3">
+    with Next.js, React, and Node.js
+  </text>
+  <circle cx="1000" cy="315" r="150" fill="#10b981" opacity="0.1"/>
+  <circle cx="1000" cy="315" r="100" fill="#10b981" opacity="0.2"/>
+  <circle cx="1000" cy="315" r="50" fill="#10b981" opacity="0.3"/>
+</svg>
